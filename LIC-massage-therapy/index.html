@@ -86,6 +86,9 @@
   display:block;
 }
 
+/* Slide 2: misma imagen, tono verde-azulado (teal de la marca) para que se sienta como otra vista */
+.hc-slide-bg.hc-bg-alt{ filter:hue-rotate(-35deg) saturate(1.1); }
+
 /* ── Overlay para contraste (clave del problema anterior) ── */
 .hc-slide::after{
   content:'';
@@ -548,7 +551,7 @@
   <div class="hc-slide hc-centered">
     <picture>
       <source media="(max-width: 768px)" srcset="img/hero-mobile.webp" width="600" height="688">
-      <img class="hc-slide-bg" src="img/hero.webp" alt="" loading="lazy" decoding="async" width="1542" height="688">
+      <img class="hc-slide-bg hc-bg-alt" src="img/hero.webp" alt="" loading="lazy" decoding="async" width="1542" height="688">
     </picture>
     <div class="hc-content">
       <div class="hc-text">
