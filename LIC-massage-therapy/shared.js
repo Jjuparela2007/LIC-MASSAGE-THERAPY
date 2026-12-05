@@ -54,6 +54,16 @@ const i18n = {
     "about.years":"años de práctica","about.name":"Raul Araque, LMT","about.role":" Terapeuta de Masaje Licenciado · Especialista AIS",
     "about.bio":"Bienvenido a Long Island City (LIC) Massage Therapy. El lugar al que puedes venir para estar libre de dolor, aprender cómo estirar para una salud óptima y relajarte en Long Island City. Mi nombre es Raul Araque. Soy un terapeuta de masaje con licencia en el estado de Nueva York. Mi objetivo es ayudar y educar a las personas. Me especializo en masaje terapéutico y Estiramiento Activo Aislado (AIS).",
     "about.bio2":"Recibí un título de Associate Degree en Estudios Ocupacionales en 2003 del Swedish Institute College of Health Sciences, una de las escuelas de masaje más antiguas del país. También fui uno de los terapeutas de masaje en The Yale Club of New York en Manhattan, donde atendí a personas de todo el mundo. Mi práctica también me ha permitido trabajar con artistas y bailarines en el Mark Morris Dance Center en el centro de Brooklyn.",
+    "about.short":"Con más de 20 años de experiencia, combino el masaje terapéutico y el Estiramiento Activo Aislado (AIS) para ayudar a las personas a moverse y sentirse mejor.",
+    "about.short2":"Aprendí el AIS directamente de su creador, el kinesiólogo Aaron Mattes, y he trabajado con artistas, atletas, adultos mayores y personas de todo tipo para acompañarlas en su dolor y ayudarles a recuperar un movimiento saludable.",
+    "about.f1":"Mi nombre es Raul Araque y soy terapeuta de masaje con licencia del estado de Nueva York. Obtuve mi título de Associate Degree en Estudios Ocupacionales en 2003 en el Swedish Institute College of Health Sciences, una de las escuelas de masaje más antiguas del país. Me especializo en masaje terapéutico y Estiramiento Activo Aislado (AIS), que aprendí directamente de su creador, el kinesiólogo Aaron Mattes.",
+    "about.f2":"En más de 20 años de práctica he trabajado con todo tipo de personas. Entre mis clientes han estado artistas (bailarines, músicos, intérpretes y actores), madres, adultos mayores y atletas, desde corredores ocasionales hasta ultramaratonistas. También he apoyado a los atletas de la Sri Chinmoy Self-Transcendence 3100 Mile Race, la carrera de ruta certificada más larga del mundo, durante sus 52 días.",
+    "about.f3":"He puesto a prueba mi mente y mi cuerpo. He completado nueve Maratones de la Ciudad de Nueva York, más de diez medias maratones, tres triatlones half-Ironman, varios triatlones de distancia olímpica y dos maratones competitivos de natación en aguas abiertas por el río Hudson (la travesía del Little Red Lighthouse, de 5,9 a 6,3 millas). Subí el Mauna Kea, la montaña más alta de Hawái (13.803 pies), donde caminé por encima de las nubes. He nadado con mantarrayas en mar abierto a medianoche, me he lanzado en paracaídas dos veces y soy buzo certificado. También practico la meditación Vipassana y he completado tres retiros de silencio de 10 días (",
+    "about.f4":"En el camino he tenido el privilegio de conocer y aprender de expertos como Aaron Mattes; Mark Allen, seis veces campeón mundial de Ironman; Stu Mittleman, quien estableció un récord mundial al correr 1.000 millas en 11 días; Sally Edwards, autora de The Heart Rate Monitor Book y Zoning; el Dr. Deepak Chopra, autor de Ageless Body, Timeless Mind; y Anthony Robbins, autor y orador motivacional, con quien he caminado sobre brasas muchas veces.",
+    "about.f5":"Estas experiencias han moldeado mi forma de trabajar. He pasado yo mismo por el dolor, la fatiga y la recuperación, así que entiendo por lo que están pasando mis clientes. Esa experiencia directa, junto con un conocimiento profundo de la anatomía y de cómo debe moverse el cuerpo, me ayuda a comprender a cada persona que llega a mí. También me permite guiarla a través de su dolor y ayudarla a recuperar un movimiento saludable, ya sea que se esté preparando para una carrera o simplemente quiera pasar el día con comodidad.",
+    "about.f6":"Mi meta es ayudarte a vivir sin dolor, con flexibilidad y en la mejor salud posible. Quiero ofrecerte más que un alivio momentáneo: quiero que entiendas cómo el masaje terapéutico combinado con el estiramiento apoya tu recuperación y mejora tu calidad de vida. Si tienes dolor, te estás recuperando de una lesión o una cirugía, o simplemente quieres sentirte y estar mejor, ¡aquí estoy para ayudarte!",
+    "about.more.open":"Leer la historia completa de Raul",
+    "about.more.close":"Ver menos",
     "cert.1":"Certificación en Terapia Manual Ortopédica – IFOMPT","cert.2":"Especialista en Medicina Deportiva – Federación Colombiana",
     "cert.3":"Técnicas Avanzadas de Liberación Miofascial – ART Certified","cert.4":"Kinesiotaping Terapéutico – Nivel Avanzado",
     "cert.5":"Terapia de Puntos Gatillo – Certificado Internacional","cert.6":"Rehabilitación Deportiva – Universidad Nacional",
@@ -237,7 +247,7 @@ const i18n = {
     "pp.s06.li5":"Recibir sus datos en un formato estructurado y de uso común.",
     "pp.s06.li6bold":"Retirar el consentimiento:",
     "pp.s06.li6":"En cualquier momento, sin afectar la legalidad del tratamiento previo.",
-    "pp.s06.highlight":"Para ejercer cualquiera de estos derechos, contáctenos en ra@licmassagetherapy.com o al teléfono +1 718-478-1951. Responderemos en un plazo máximo de 30 días.",
+    "pp.s06.highlight":"Para ejercer cualquiera de estos derechos, contáctenos en ra@licmassagetherapy.com o por WhatsApp (@licmassagetherapy). Responderemos en un plazo máximo de 30 días.",
     "pp.s06.highlightDays":"30 días",
 
     // Sección 07 — Cookies
@@ -261,8 +271,8 @@ const i18n = {
     "pp.s10.li1val":"LIC Massage Therapy",
     "pp.s10.li2bold":"Dirección:",
     "pp.s10.li2val":"Long Island New York, NY",
-    "pp.s10.li3bold":"Teléfono:",
-    "pp.s10.li3val":"+1 718-478-1951",
+    "pp.s10.li3bold":"WhatsApp:",
+    "pp.s10.li3val":"@licmassagetherapy",
     "pp.s10.li4bold":"Email:",
     "pp.s10.li5bold":"Horario de atención:",
     "pp.s10.li5val":"Lun–Vie 10 am–7 pm · Sáb 10 am–6 pm · Dom 10 am - 5 pm",
@@ -296,7 +306,7 @@ const i18n = {
     "privacy.consent":"de LIC Massage Therapy. Autorizo el uso de mis datos para gestionar mi reserva y recibir comunicaciones relacionadas con mi cita.",
 
     // Teléfono de contacto
-    "book.phone":"+1 718-478-1951",
+    "book.phone":"@licmassagetherapy",
 
     // Estados del botón de envío
     "form.submitting":"Abriendo WhatsApp…",
@@ -470,9 +480,9 @@ const i18n = {
     "gift.cta":"Haz clic y pide el tuyo",
     "gift.mail.subject":"Quiero un certificado de regalo 🎁",
     "gift.mail.body":"¡Hola Raul!\n\nQuiero regalar una experiencia de bienestar y recuperación: me interesa un certificado de regalo de LIC Massage Therapy.\n\nEs el regalo perfecto para cumpleaños, aniversarios, fiestas o simplemente para decir \"gracias\". Por favor envíame los detalles para tener el mío listo lo antes posible.\n\nNombre de quien recibirá el regalo:\nSesión o monto que me interesa:\n\n¡Muchas gracias!",
-    "call.cta.heading":"¿Tienes dudas? Llámame",
-    "call.cta.sub":"Toca el número para llamar y con gusto te oriento",
-    "cancel.top.title":"¿Tienes alguna pregunta? O si deseas agendar una cita, por favor llámame o escríbeme.",
+    "call.cta.heading":"¿Tienes dudas? Escríbeme por WhatsApp",
+    "call.cta.sub":"Toca el botón para chatear y con gusto te oriento",
+    "cancel.top.title":"¿Tienes alguna pregunta? O si deseas agendar una cita, por favor escríbeme por WhatsApp o por correo.",
     "cancel.help.mailBody":"Hola equipo,\n\nTengo una pregunta sobre las políticas de cancelación / reprogramación de citas.\n\n[Escribe aquí tu mensaje]\n\nGracias.",
 
     // ── NUEVAS CLAVES — servicios.html · Sección Estudio ─────────────────────
@@ -827,6 +837,16 @@ const i18n = {
     "about.years":"years of practice","about.name":"Raul Araque, LMT","about.role":"Licensed Massage Therapist · AIS Specialist",
     "about.bio":"Welcome to Long Island City (L.I.C) Massage Therapy. The place to come to be pain-free, learn how to stretch for optimum health, and relax in Long Island City. My name is Raul Araque. I am a New York State licensed massage therapist. My goal is to help and educate individuals. I specialize in therapeutic massage and Active Isolated Stretching (AIS).",
     "about.bio2":"I received an Associates Degree in Occupational Studies in 2003, from the Swedish Institute College of Health Sciences, one of the oldest massage schools in the country. I was also one of the massage therapists at The Yale Club of New York in Manhattan, where I saw people from all over the world. My practice has also allowed me to work with performers and dancers at the Mark Morris Dance Center in Downtown Brooklyn.",
+    "about.short":"With more than 20 years of experience, I combine therapeutic massage and Active Isolated Stretching (AIS) to help people move and feel better.",
+    "about.short2":"I learned AIS directly from its developer, kinesiologist Aaron Mattes, and I have worked with artists, athletes, seniors and everyday people to guide them through pain and restore healthy movement.",
+    "about.f1":"My name is Raul Araque, and I am a New York State licensed massage therapist. I earned my Associate in Occupational Studies degree in 2003 from the Swedish Institute College of Health Sciences, one of the oldest massage schools in the country. I specialize in therapeutic massage and Active Isolated Stretching (AIS), which I learned directly from its developer, kinesiologist Aaron Mattes.",
+    "about.f2":"In more than 20 years of practice, I have worked with all kinds of people. My clients have included artists (dancers, musicians, performers and actors), mothers, seniors, and athletes ranging from casual runners to ultramarathoners. I have also helped support the athletes of the Sri Chinmoy Self-Transcendence 3100 Mile Race, the longest certified road race in the world, throughout its 52 days.",
+    "about.f3":"I've challenged my mind and my body. I have completed nine New York City Marathons, more than ten half marathons, three half-Ironman triathlons, several Olympic-distance triathlons, and two competitive open-water marathon swims down the Hudson River (the Little Red Lighthouse swim, 5.9 to 6.3 miles). I've hiked Mauna Kea, the tallest mountain in Hawaii (13,803 ft), where I walked above the clouds. I've swum with manta rays in the open ocean at midnight and gone skydiving twice, and I'm a certified scuba diver. I also practice Vipassana meditation and have completed three 10-day silent retreats (",
+    "about.f4":"Along the way, I've had the privilege of meeting and learning from experts including Aaron Mattes; Mark Allen, six-time Ironman World Champion; Stu Mittleman, who set a world record by running 1,000 miles in 11 days; Sally Edwards, author of The Heart Rate Monitor Book and Zoning; Dr. Deepak Chopra, author of Ageless Body, Timeless Mind; and Anthony Robbins, author and motivational speaker, with whom I have walked across hot coals many times.",
+    "about.f5":"These experiences have shaped the way I work. I've been through the pain, fatigue and recovery myself, so I understand what my clients are going through. That firsthand experience, along with a deep knowledge of anatomy and of how the body should move, helps me understand each person who comes to me. It also lets me guide them through their pain and help restore healthy movement, whether they're training for a race or just want to get through the day comfortably.",
+    "about.f6":"My goal is to help you be pain-free and flexible, and in the best health possible. I want to offer more than in-the-moment relief. I want you to understand how massage therapy combined with stretching supports your recovery and improves your quality of life. If you are in pain, recovering from an injury or surgery, or just want to feel and be better, I am here to help!",
+    "about.more.open":"Read Raul’s full story",
+    "about.more.close":"Show less",
     "cert.1":"Orthopedic Manual Therapy Certification – IFOMPT","cert.2":"Sports Medicine Specialist – Colombian Federation",
     "cert.3":"Advanced Myofascial Release Techniques – ART Certified","cert.4":"Therapeutic Kinesiotaping – Advanced Level",
     "cert.5":"Trigger Point Therapy – International Certificate","cert.6":"Sports Rehabilitation – National University",
@@ -1007,7 +1027,7 @@ const i18n = {
     "pp.s06.li5":"Receive your data in a structured, commonly used format.",
     "pp.s06.li6bold":"Withdraw consent:",
     "pp.s06.li6":"At any time, without affecting the lawfulness of prior processing.",
-    "pp.s06.highlight":"To exercise any of these rights, contact us at ra@licmassagetherapy.com or by phone at +1 718-478-1951. We will respond within a maximum of 30 days.",
+    "pp.s06.highlight":"To exercise any of these rights, contact us at ra@licmassagetherapy.com or on WhatsApp (@licmassagetherapy). We will respond within a maximum of 30 days.",
     "pp.s06.highlightDays":"30 days",
 
     // Section 07 — Cookies
@@ -1031,8 +1051,8 @@ const i18n = {
     "pp.s10.li1val":"LIC Massage Therapy",
     "pp.s10.li2bold":"Address:",
     "pp.s10.li2val":"Long Island New York, NY",
-    "pp.s10.li3bold":"Phone:",
-    "pp.s10.li3val":"+1 718-478-1951",
+    "pp.s10.li3bold":"WhatsApp:",
+    "pp.s10.li3val":"@licmassagetherapy",
     "pp.s10.li4bold":"Email:",
     "pp.s10.li5bold":"Office hours:",
     "pp.s10.li5val":"Mon–Fri 10 am–7 pm · Sat 10 am–6 pm · Sun closed",
@@ -1066,7 +1086,7 @@ const i18n = {
     "privacy.consent":"of LIC Massage Therapy. I authorize the use of my data to manage my booking and receive communications related to my appointment.",
 
     // Contact phone
-    "book.phone":"+1 718-478-1951",
+    "book.phone":"@licmassagetherapy",
 
     // Submit button states
     "form.submitting":"Opening WhatsApp…",
@@ -1240,9 +1260,9 @@ const i18n = {
     "gift.cta":"Click and order yours",
     "gift.mail.subject":"I'd like a gift certificate 🎁",
     "gift.mail.body":"Hi Raul!\n\nI'd love to give the gift of relaxation and recovery — I'm interested in a LIC Massage Therapy gift certificate.\n\nIt's the perfect gift for birthdays, anniversaries, holidays, or just to say \"thank you\". Please send me the details so I can get mine ready as soon as possible.\n\nRecipient's name:\nSession or amount I'm interested in:\n\nThank you!",
-    "call.cta.heading":"Have questions? Call me",
-    "call.cta.sub":"Tap the number to call — I'm happy to help",
-    "cancel.top.title":"Any questions? or if you would like to book an appointment please call me or email me.",
+    "call.cta.heading":"Have questions? Message me on WhatsApp",
+    "call.cta.sub":"Tap the button to chat — I'm happy to help",
+    "cancel.top.title":"Any questions? or if you would like to book an appointment please message me on WhatsApp or email me.",
     "cancel.help.mailBody":"Hello team,\n\nI have a question about the cancellation / rescheduling policy.\n\n[Write your message here]\n\nThank you.",
 
     // ── NEW KEYS — servicios.html · Studio Section ───────────────────────────
