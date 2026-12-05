@@ -86,8 +86,26 @@
   display:block;
 }
 
-/* Slide 2: misma imagen en azul profundo + blanco (solo azul y blanco, sin otros colores) */
+/* Slide 2: negativo de la imagen (predomina el blanco, la figura en azul; solo azul y blanco) */
 .hc-slide-bg.hc-bg-alt{ filter:url(#heroNavy); }
+.hc-slide.hc-light::after{
+  background:radial-gradient(ellipse 62% 58% at 50% 45%, rgba(255,255,255,.72) 0%, rgba(255,255,255,.35) 55%, rgba(255,255,255,0) 100%);
+}
+.hc-slide.hc-light .hc-title{ color:#16324a; text-shadow:none; }
+.hc-slide.hc-light .hc-title em{ color:#2a63a0; }
+.hc-slide.hc-light .hc-title .light{ color:#16324a; }
+.hc-slide.hc-light .hc-divider{ background:linear-gradient(90deg,transparent,#2a63a0,transparent); }
+.hc-slide.hc-light .hc-desc{ color:#2c4a66; font-weight:400; text-shadow:none; }
+.hc-slide.hc-light .hc-btn-primary{ background:#2a63a0; border-color:#2a63a0; color:#fff; }
+.hc-slide.hc-light .hc-btn-primary:hover{ background:#16324a; border-color:#16324a; box-shadow:0 12px 30px rgba(22,50,74,.3); }
+/* controles (flechas, puntos, contador) legibles sobre fondo blanco */
+.hero-carousel.hc-on-light .hc-arrow{ background:rgba(255,255,255,.75); border-color:rgba(22,50,74,.3); color:#16324a; }
+.hero-carousel.hc-on-light .hc-arrow:hover{ background:#2a63a0; border-color:#2a63a0; color:#fff; }
+.hero-carousel.hc-on-light .hc-dot,
+.hero-carousel.hc-on-light .hc-dot.active{ background:rgba(22,50,74,.25); }
+.hero-carousel.hc-on-light .hc-dot.active::after{ background:#16324a; }
+.hero-carousel.hc-on-light .hc-counter{ color:rgba(22,50,74,.7); }
+.hero-carousel.hc-on-light .hc-counter b{ color:#16324a; }
 
 /* ── Overlay para contraste (clave del problema anterior) ── */
 .hc-slide::after{
@@ -620,14 +638,14 @@
 })();
 </script>
 
-<!-- Filtro duotono: mismo dibujo en azul profundo + blanco (slide 2 del hero) -->
+<!-- Filtro duotono: negativo del dibujo (fondo blanco, figura azul) para el slide 2 del hero -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="heroNavy" color-interpolation-filters="sRGB">
     <feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/>
     <feComponentTransfer>
-      <feFuncR type="table" tableValues="0.031 0.039 0.051 0.063 0.075 0.090 0.110 0.173 0.659 0.925 1.000"/>
-      <feFuncG type="table" tableValues="0.094 0.122 0.153 0.184 0.220 0.259 0.314 0.416 0.784 0.953 1.000"/>
-      <feFuncB type="table" tableValues="0.169 0.220 0.267 0.322 0.376 0.431 0.525 0.651 0.910 0.980 1.000"/>
+      <feFuncR type="table" tableValues="1.000 1.000 0.984 0.973 0.961 0.949 0.933 0.812 0.498 0.227 0.122"/>
+      <feFuncG type="table" tableValues="1.000 1.000 0.992 0.984 0.976 0.969 0.957 0.882 0.663 0.451 0.357"/>
+      <feFuncB type="table" tableValues="1.000 1.000 1.000 0.996 0.992 0.988 0.980 0.949 0.827 0.678 0.580"/>
     </feComponentTransfer>
   </filter>
 </svg>
@@ -659,7 +677,7 @@
 
 
   <!-- Slide 3 -->
-  <div class="hc-slide hc-centered">
+  <div class="hc-slide hc-centered hc-light">
     <picture>
       <source media="(max-width: 768px)" srcset="img/hero-mobile.webp" width="600" height="688">
       <img class="hc-slide-bg hc-bg-alt" src="img/hero.webp" alt="" loading="lazy" decoding="async" width="1542" height="688">
@@ -725,6 +743,7 @@
     root.classList.add('hc-started');
     idx = (n + total) % total;
     slides.forEach(function(s,i){ s.classList.toggle('active', i===idx); });
+    root.classList.toggle('hc-on-light', slides[idx].classList.contains('hc-light'));
     dots.forEach(function(d,i){
       d.classList.toggle('active', i===idx);
       d.classList.remove('run');
