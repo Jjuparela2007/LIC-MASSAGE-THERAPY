@@ -79,10 +79,11 @@
   <div class="call-cta-inner">
     <h2 class="call-cta-heading" data-i18n="call.cta.heading">¿Tienes dudas? Llámame</h2>
     <p class="call-cta-sub" data-i18n="call.cta.sub">Toca el número para llamar y con gusto te oriento</p>
-    <a href="tel:+17184781951" class="call-cta-btn" aria-label="Call +1 718 478 1951">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <a href="tel:+17184781951" class="call-cta-btn" aria-label="Llamar al 718 478 1951">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
       <span>718 478 1951</span>
     </a>
+    <a href="mailto:ra@licmassagetherapy.com" class="call-cta-email" data-i18n="call.cta.email">o escríbeme a ra@licmassagetherapy.com</a>
   </div>
 </section>
 <style>
@@ -131,6 +132,18 @@
 }
 .call-cta-btn:active { transform: translateY(0); }
 .call-cta-btn svg { flex-shrink: 0; }
+.call-cta-email {
+  display: block;
+  margin-top: 1.4rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: rgba(240,237,232,0.7);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+.call-cta-email:hover { color: #fff; }
 @media (max-width: 640px) {
   .call-cta-section { padding: 4rem 1.5rem; }
   .call-cta-btn { width: 100%; }

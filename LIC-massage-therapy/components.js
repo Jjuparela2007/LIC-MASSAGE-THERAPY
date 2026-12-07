@@ -454,7 +454,7 @@
       <div class="social-links">
         <a href="https://www.instagram.com/licmassagetherapy?igsh=MXJyMDU5M2h0NHpudA%3D%3D" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">${ICONS.instagram}</a>
         <a href="https://www.facebook.com/licmst?rdid=8ZIs4nAKwI0Xblo7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Coq5x8tCq%2F#" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">${ICONS.facebook}</a>
-        <a href="tel:+17184781951" class="social-link" aria-label="Call +1 718-478-1951">${ICONS.phone}</a>
+        <a href="https://wa.me/licmassagetherapy" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">${ICONS.whatsapp}</a>
       </div>
     </div>
 
@@ -479,8 +479,8 @@
           <span data-i18n="book.hours">Lun–Vie: 10am–7pm<br>Sáb: 10am–6pm · Dom: Cerrado</span>
         </div>
         <div class="footer-contact-item">
-          ${ICONS.phone}
-          <a href="tel:+17184781951" class="footer-contact-link">+1 718-478-1951</a>
+          ${ICONS.whatsapp}
+          <a href="https://wa.me/licmassagetherapy" target="_blank" rel="noopener noreferrer" class="footer-contact-link">@licmassagetherapy</a>
         </div>
         <div class="footer-contact-item">
           ${ICONS.email}
@@ -498,6 +498,31 @@
     </div>
   </div>`;
     return footer;
+  }
+
+  /* ── Componente: Banner "¿No encuentras hora?" ───────────────────────── */
+  /* Se inserta justo antes del footer en TODAS las páginas.
+     Textos en shared.js (claves slot.cta.*) · estilos en shared.css (.slot-cta). */
+  function renderSlotCta() {
+    const sec = document.createElement('section');
+    sec.className = 'slot-cta';
+    sec.setAttribute('aria-labelledby', 'slotCtaTitle');
+    sec.innerHTML = `
+    <div class="slot-cta-card">
+      <span class="slot-cta-eyebrow" data-i18n="slot.cta.eyebrow">Agenda a tu medida</span>
+      <h2 class="slot-cta-title" id="slotCtaTitle" data-i18n="slot.cta.title">¿No encuentras una hora disponible?</h2>
+      <p class="slot-cta-sub" data-i18n="slot.cta.sub">Llámame o contáctame y busco un espacio para ti en mi agenda. Tu bienestar no tiene por qué esperar.</p>
+      <a href="tel:+17184781951" class="slot-cta-btn" aria-label="Llamar al 718 478 1951">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <span data-i18n="slot.cta.btn">Contáctame</span>
+      </a>
+      <div class="slot-cta-alt">
+        <a href="tel:+17184781951" class="slot-cta-phone">718 478 1951</a>
+        <span class="slot-cta-dot" aria-hidden="true">·</span>
+        <a href="mailto:ra@licmassagetherapy.com" class="slot-cta-mail" data-i18n="slot.cta.email">o envíame un email</a>
+      </div>
+    </div>`;
+    return sec;
   }
 
   /* ── Componente: Cursor ───────────────────────────────────────────────── */
@@ -550,6 +575,7 @@
       // Footer al final, antes de los <script>
       const scripts = body.querySelectorAll('script');
       const lastScript = scripts[scripts.length - 1];
+      body.insertBefore(renderSlotCta(), lastScript || null);
       body.insertBefore(renderFooter(), lastScript || null);
 
       // Re-aplicar el idioma guardado sobre los nodos recién insertados
