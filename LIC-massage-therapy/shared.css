@@ -1358,8 +1358,9 @@ body.light .cta-strip { border-top-color: rgba(26,26,32,0.12); }
     gap: 1rem;
   }
 
-  /* Ocultar el segundo track (duplicado para el loop infinito) */
-  .testimonials-wrapper .testimonial-track:nth-child(2) {
+  /* En móvil no hay loop infinito: se ocultan las tarjetas duplicadas
+     (.is-dup) y se muestran las dos filas, cada testimonio una sola vez */
+  .testimonial-card-full.is-dup {
     display: none;
   }
 
@@ -2691,27 +2692,6 @@ p, h1, h2, h3, h4, h5, h6, span, div, li {
 }
 .slot-cta-btn:active { transform: translateY(0); }
 .slot-cta-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.slot-cta-alt {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem 0.7rem;
-  margin-top: 1.4rem;
-  font-family: var(--font-body);
-  font-size: 0.92rem;
-  color: var(--text-muted);
-}
-.slot-cta-phone,
-.slot-cta-mail {
-  color: var(--electric);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease, color 0.2s ease;
-}
-.slot-cta-phone { font-weight: 500; }
-.slot-cta-phone:hover,
-.slot-cta-mail:hover { color: var(--text-primary); border-bottom-color: currentColor; }
 @media (max-width: 640px) {
   .slot-cta { padding: 3rem 1rem; }
   .slot-cta-card { padding: 2.4rem 1.4rem; }

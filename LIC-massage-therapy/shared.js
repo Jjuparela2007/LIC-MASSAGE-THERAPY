@@ -114,8 +114,9 @@ const i18n = {
     "ais.badge": "Raúl Araque, Terapeuta",
     "ais.eyebrow": "El Método",
     "ais.heading": "Estiramiento Activo Aislado",
-    "ais.paragraph1": "Desarrollado por el kinesiólogo Aaron L. Mattes, el AIS es un protocolo de estiramiento validado científicamente que aísla músculos individuales sosteniendo cada estiramiento solo 1.5–2 segundos, evitando el reflejo de protección que limita el estiramiento tradicional.",
-    "ais.paragraph2": "Este enfoque permite que el músculo se alargue de verdad, aumenta la circulación al tejido y produce cambios neurológicos duraderos que mejoran la postura, reducen el dolor y elevan la capacidad atlética.",
+    "ais.paragraph1": "El Estiramiento Activo Aislado y Fortalecimiento (AIS) es un método sistemático para alargar los músculos y liberar la fascia que redefine lo que significa \"estirar\". Practico AIS desde hace más de 12 años y me formé directamente con el kinesiólogo Aaron Mattes, quien desarrolló el método y es ampliamente reconocido como el principal educador en flexibilidad.",
+    "ais.paragraph2": "A diferencia del estiramiento tradicional, el AIS trabaja con tu cuerpo y no en su contra. El resultado es un cuerpo que se mueve como debe. El AIS puede ayudar a disminuir el dolor, mejorar la flexibilidad y el equilibrio, ampliar el rango de movimiento, desarrollar fuerza y restaurar la función física. Por eso funciona igual de bien para prevenir lesiones y mejorar el rendimiento que para recuperarse después de entrenar.",
+    "ais.paragraph3": "Para conocer más sobre el Método Mattes, visita",
     "ais.list1": "Apunta con precisión a grupos musculares específicos",
     "ais.list2": "Evita el reflejo miotático de estiramiento (regla de los 2 segundos)",
     "ais.list3": "Aumenta la circulación y oxigenación local",
@@ -488,7 +489,6 @@ const i18n = {
     "slot.cta.title":"¿No encuentras una hora disponible?",
     "slot.cta.sub":"Llámame o contáctame y busco un espacio para ti en mi agenda. Tu bienestar no tiene por qué esperar.",
     "slot.cta.btn":"Contáctame",
-    "slot.cta.email":"o envíame un email",
     "cancel.help.mailBody":"Hola equipo,\n\nTengo una pregunta sobre las políticas de cancelación / reprogramación de citas.\n\n[Escribe aquí tu mensaje]\n\nGracias.",
 
     // ── NUEVAS CLAVES — servicios.html · Sección Estudio ─────────────────────
@@ -901,8 +901,9 @@ const i18n = {
     "ais.badge": "Raul Araque, Therapist",
     "ais.eyebrow": "The Method",
     "ais.heading": "Active Isolated Stretching",
-    "ais.paragraph1": "Developed by kinesiologist Aaron L. Mattes, AIS is a scientifically validated stretching protocol that isolates individual muscles, holding each stretch for only 1.5–2 seconds to avoid the protective reflex that limits traditional stretching.",
-    "ais.paragraph2": "This approach allows the muscle to lengthen effectively, increases circulation to the tissue, and creates lasting neurological changes that improve posture, reduce pain, and enhance athletic performance.",
+    "ais.paragraph1": "Active Isolated Stretching and Strengthening (AIS) is a systematic method of lengthening muscles and releasing fascia that redefines what it means to \"stretch.\" I have practiced AIS for more than 12 years, and I trained directly with kinesiologist Aaron Mattes, who developed the method and is widely regarded as the leading educator on flexibility.",
+    "ais.paragraph2": "Unlike traditional stretching, AIS works with your body rather than against it. The result is a body that moves the way it should. AIS can help decrease pain, improve flexibility and balance, expand range of motion, build strength and restore physical function. That's why it works just as well for preventing injury and improving performance as it does for recovering after a workout.",
+    "ais.paragraph3": "To learn more about the Mattes Method, visit",
     "ais.list1": "Precisely targets specific muscle groups",
     "ais.list2": "Avoids the stretch reflex (2-second rule)",
     "ais.list3": "Increases local circulation and oxygenation",
@@ -1274,7 +1275,6 @@ const i18n = {
     "slot.cta.title":"Can't find an available time?",
     "slot.cta.sub":"Call me or get in touch and I'll find a spot for you in my schedule. Your well-being shouldn't have to wait.",
     "slot.cta.btn":"Contact me",
-    "slot.cta.email":"or send me an email",
     "cancel.help.mailBody":"Hello team,\n\nI have a question about the cancellation / rescheduling policy.\n\n[Write your message here]\n\nThank you.",
 
     // ── NEW KEYS — servicios.html · Studio Section ───────────────────────────
