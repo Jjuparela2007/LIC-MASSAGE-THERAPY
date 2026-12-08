@@ -540,6 +540,19 @@ body.light .about-overlay { background: linear-gradient(to bottom, transparent 6
   transform: translateY(-6px);
 }
 
+/* Todas las tarjetas de una fila miden lo mismo: el autor siempre queda
+   pegado al borde inferior, sin importar cuánto texto tenga el testimonio */
+.testimonial-card-full {
+  display: flex;
+  flex-direction: column;
+}
+.testimonial-card-full .testimonial-text {
+  margin-bottom: 24px;
+}
+.testimonial-card-full .testimonial-author {
+  margin-top: auto;
+}
+
 /* ─── QUOTE (MEJORADO) ─────────────────────────────────── */
 
 .testimonial-quote {
